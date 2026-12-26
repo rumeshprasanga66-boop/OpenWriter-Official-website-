@@ -1,0 +1,17 @@
+{
+  "name": "openwriter-official-website",
+  "main": "server/index.mjs",
+  "compatibility_date": "2024-09-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "public"
+  },
+  "no_bundle": true,
+  "rules": [
+    {
+      "type": "ESModule",
+      "globs": ["server/**/*.mjs", "server/**/*.js"]
+    }
+  ]
+}

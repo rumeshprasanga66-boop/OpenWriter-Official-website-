@@ -11,12 +11,23 @@ This repository contains the deployable OpenWriter website and its full source a
 
 The build in `site/` is a Cloudflare Workers application.
 
+Add these repository secrets in GitHub:
+
+```text
+CLOUDFLARE_API_TOKEN
+CLOUDFLARE_ACCOUNT_ID
+```
+
+Then run the **Deploy OpenWriter Website** workflow, or push to `main`.
+
+Manual deploy:
+
 ```bash
 npm install -g wrangler
 npx wrangler --cwd site deploy
 ```
 
-Configure the production secrets and bindings in Cloudflare before exposing the site. The build was generated from the OpenWriter console application.
+The worker name is `openwriter-official-website`. Configure the production auth, Stripe, database, and email bindings before exposing the site. The build was generated from the OpenWriter console application.
 
 ## Local preview
 
