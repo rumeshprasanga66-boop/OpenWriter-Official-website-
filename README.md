@@ -35,6 +35,10 @@ The worker name is `openwriter-official-website`. Configure the production auth,
 npx wrangler --cwd site dev
 ```
 
+## Billing and login
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for the Stripe, Google OAuth, PlanetScale, and Cloudflare setup.
+
 ## Source
 
 Extract `source/openwriter-full-source.zip`, then follow the repository build instructions. The main website application is in `packages/console/app`; the documentation site is in `packages/web`.
