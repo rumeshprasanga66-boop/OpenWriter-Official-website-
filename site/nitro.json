@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26T06:00:18.169Z",
+  "preset": "cloudflare-module",
+  "framework": {
+    "name": "nitro",
+    "version": ""
+  },
+  "versions": {
+    "nitro": "3.0.1-alpha.1"
+  },
+  "commands": {
+    "preview": "npx wrangler --cwd ./ dev",
+    "deploy": "npx wrangler --cwd ./ deploy"
+  },
+  "config": {
+    "cloudflare": {
+      "nodeCompat": true,
+      "deployConfig": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow shared content pages
+Disallow: /s/
+Disallow: /share/
+
+Sitemap: https://openwriter.ai/sitemap.xml
+Sitemap: https://openwriter.ai/data/sitemap.xml
