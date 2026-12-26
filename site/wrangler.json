@@ -8,6 +8,9 @@
     "directory": "public"
   },
   "no_bundle": true,
+  "vars": {
+    "SST_RESOURCE_App": "{\"stage\":\"production\",\"name\":\"openwriter\"}"
+  },
   "rules": [
     {
       "type": "ESModule",
